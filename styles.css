@@ -1,0 +1,36 @@
+
+body {
+  background-image: url(./assets/abstract-bright-geometric-line-modern-wallpaper-design_1017-60099.jpg);
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  
+}
+.tittle{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 80px;
+    color:purple;
+    margin-top: 10%;
+}
+ 
+ 
+ 
+
+
+
+/* Additional responsive behavior */
+@media (max-width: 768px) {
+  .clock {
+    font-size: 12vw; /* Larger font for tablets */
+    padding: 7vw 12vw; /* Adjust padding for smaller devices */
+  }
+}
+
+@media (max-width: 480px) {
+  .clock {
+    font-size: 16vw; /* Even larger font for small screens */
+    padding: 10vw 15vw; /* Adjust padding accordingly */
+  }
+}
